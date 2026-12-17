@@ -49,7 +49,7 @@ All 16 sites with a US Privacy string flipped it to opted out under GPC, and all
 
 My honor rate among sites with a signal (90%) is much higher than the 43 to 45% Hausladen et al. report. I do not think these numbers compare. My sample is the 500 most popular domains, which are large, well-configured sites, and I only looked at home pages. Theirs is 3,000+ sites with evidence of selling or sharing data, and they require every implemented string to agree. With 61 sites, one run and one vantage point, my numbers are a snapshot, not a finding.
 
-Full results: [results/summary.md](results/summary.md). `make report` also writes a per-site table with the evidence for each label (`results/sites.csv`).
+Full results: [results/summary.md](results/summary.md), per-site labels and evidence in [results/sites.csv](results/sites.csv).
 
 ### How it works
 
