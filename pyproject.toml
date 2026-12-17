@@ -1,0 +1,23 @@
+[project]
+name = "gpcwatch"
+version = "0.1.0"
+description = "Measure whether websites honor the Global Privacy Control opt-out signal"
+requires-python = ">=3.10"
+dependencies = ["playwright>=1.48"]
+
+[project.scripts]
+gpcwatch = "gpcwatch.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gpcwatch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+uv.lock
+# Raw crawl data (cookie values, consent ids) and the full Tranco list stay local.
+data/
